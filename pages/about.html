@@ -66,37 +66,119 @@
 
   <main style="margin-top: var(--header-height);">
 
-    <!-- SECTION 1: STORY HERO -->
-    <section class="section hero-section" style="padding-bottom: 60px;">
+
+
+    <section class="section hero-section">
       <div class="container hero-grid">
         <div class="hero-content">
-          <span class="badge"><i class="fas fa-history"></i> My Story</span>
-          <h1 class="hero-title">Pioneering <span>Optimized</span> Serverless Systems</h1>
-          <p class="hero-subtitle">I established Serverless.IO to eliminate over-provisioned cloud servers. I help
-            developer teams structure lightweight pipelines that scale instantly without paying for idle compute cycles.
-          </p>
+          <span class="badge"><i class=""></i> About Me</span>
+          <h1 class="hero-title">Meet the <span>Serverless</span> Specialist</h1>
+          <p class="hero-subtitle">Discover the expertise, technical credentials, and engineering philosophy that powers Serverless.IO.</p>
           <div class="hero-buttons">
-            <a href="services.html" class="btn btn-primary">Our Solutions</a>
-            <a href="contact.html" class="btn btn-secondary">Connect With Us</a>
+            <a href="contact.html" class="btn btn-primary">Get In Touch</a>
+            <a href="services.html" class="btn btn-secondary">Our Services</a>
           </div>
         </div>
-        <div class="hero-visual">
+    <div class="hero-visual">
           <div class="serverless-graphic">
             <div class="graphic-header">
               <span class="dot dot-red"></span>
               <span class="dot dot-yellow"></span>
               <span class="dot dot-green"></span>
-              <span class="graphic-title">consultant-profile.json</span>
+              <span class="graphic-title">about me-overview.yaml</span>
             </div>
             <div class="graphic-content">
-              <span class="code-keyword">const</span> consultant = {<br>
-              &nbsp;&nbsp;name: <span class="code-string">"Serverless.IO Architect"</span>,<br>
-              &nbsp;&nbsp;focus: <span class="code-string">"Cloud Cost & Latency Optimization"</span>,<br>
-              &nbsp;&nbsp;certifications: [<span class="code-string">"AWS Solutions Architect Pro"</span>, <span
-                class="code-string">"GCP Cloud Dev"</span>],<br>
-              &nbsp;&nbsp;philosophy: <span class="code-string">"No idle servers, no wasted cost."</span><br>
-              };
+              <span class="code-keyword">CoreServices:</span><br>
+              &nbsp;&nbsp;<span class="code-keyword">- Name:</span> <span class="code-string">"FaaS Power
+                Tuning"</span><br>
+              &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">Impact:</span> <span class="code-string">"Up to 80%
+                latency reduction"</span><br>
+              &nbsp;&nbsp;<span class="code-keyword">- Name:</span> <span class="code-string">"Database Connection
+                Pooling"</span><br>
+              &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">Impact:</span> <span class="code-string">"Prevents
+                relational SQL crashes"</span><br>
+              &nbsp;&nbsp;<span class="code-keyword">- Name:</span> <span class="code-string">"IaC SAM & CDK
+                Blueprinting"</span><br>
+              &nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">Impact:</span> <span class="code-string">"Instant,
+                secure, repeatable deploys"</span>
             </div>
+          </div>
+        </div>
+  </div>
+</section>
+    <!-- SECTION 2: PROFILE & STORY DETAIL -->
+    <section class="section about-profile-section" style="padding-top: 40px; padding-bottom: 60px; border-top: 1px solid var(--border-color); background: rgba(79, 70, 229, 0.01);">
+      <div class="container">
+        <div class="profile-grid">
+          <!-- Left Column: Profile Card -->
+          <div class="profile-sidebar premium-card">
+            <div class="profile-img-container">
+              <img src="../assets/img/kiran.png" alt="Kiran Selvaraj" class="profile-img">
+              <span class="availability-badge">
+                <span class="pulse-dot"></span> Available for hire
+              </span>
+            </div>
+            <h2 class="profile-name">Kiran Selvaraj</h2>
+            <span class="profile-title">Freelance Serverless Architect</span>
+            <p class="profile-location"><i class="fas fa-map-marker-alt"></i> Chennai, India &bull; Remote Worldwide</p>
+            <div class="profile-socials">
+              <a href="#" class="btn btn-secondary social-btn"><i class="fab fa-github"></i> GitHub</a>
+              <a href="#" class="btn btn-secondary social-btn"><i class="fab fa-linkedin"></i> LinkedIn</a>
+            </div>
+          </div>
+
+          <!-- Right Column: Story & Skills -->
+          <div class="profile-story">
+            <span class="badge"><i class=""></i> My Story</span>
+            <h1 class="hero-title story-heading" style="font-size: 2.25rem;">From Servers to <span>Serverless</span> Obsession</h1>
+            
+            <p class="story-text">I started building Serverless.IO Web applications in 2018 with heavy virtual machines and monoliths, constantly hitting walls of scaling delays, idle server bills, and maintenance headaches. When I discovered AWS Lambda and serverless, the elegance was immediate — but so were the cold start traps.</p>
+          
+            <div class="skills-container">
+              <h3 class="skills-title">Technical Skills</h3>
+              
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Serverless Architecture Design</span>
+                  <span class="skill-percent">98%</span>
+                </div>
+                <div class="skill-bar-wrapper">
+                  <div class="skill-bar" style="width: 98%;"></div>
+                </div>
+              </div>
+
+              
+
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Infrastructure as Code (SAM / CDK)</span>
+                  <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-bar-wrapper">
+                  <div class="skill-bar" style="width: 90%;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Metrics Grid -->
+        <div class="profile-metrics-grid">
+          <div class="metric-box premium-card">
+            <h3 class="metric-value">80+</h3>
+            <p class="metric-label">Architectures Shipped</p>
+          </div>
+          <div class="metric-box premium-card">
+            <h3 class="metric-value">6+</h3>
+            <p class="metric-label">Years Exp</p>
+          </div>
+          <div class="metric-box premium-card">
+            <h3 class="metric-value">60%+</h3>
+            <p class="metric-label">Bill Reductions</p>
+          </div>
+          <div class="metric-box premium-card">
+            <h3 class="metric-value">99.99%</h3>
+            <p class="metric-label">SLA Achieved</p>
           </div>
         </div>
       </div>
